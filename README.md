@@ -1,1 +1,2 @@
-# Calculator
+# caluculator
+done with html and css
